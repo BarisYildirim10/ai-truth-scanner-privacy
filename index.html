@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for AI Truth Scanner - Lie Test Android application." />
+  <title>Privacy Policy – AI Truth Scanner: Lie Test</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:          #0d0f14;
+      --surface:     #161920;
+      --surface-2:   #1e2330;
+      --border:      #2a2f3d;
+      --accent:      #4f8ef7;
+      --accent-dim:  #3a6fd4;
+      --text:        #e2e6f0;
+      --text-muted:  #8892a4;
+      --green:       #34d399;
+      --yellow:      #fbbf24;
+      --radius:      12px;
+      --max-w:       820px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      padding: 0 16px 80px;
+    }
+
+    /* ── Header ── */
+    header {
+      text-align: center;
+      padding: 56px 0 40px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 48px;
+    }
+
+    .app-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #1e3a8a 0%, #4f8ef7 100%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 32px rgba(79,142,247,.25);
+    }
+
+    header h1 {
+      font-size: clamp(22px, 5vw, 32px);
+      font-weight: 700;
+      letter-spacing: -.5px;
+      color: #fff;
+    }
+
+    header h1 span { color: var(--accent); }
+
+    .subtitle {
+      color: var(--text-muted);
+      margin-top: 8px;
+      font-size: 14px;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .badge {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: .3px;
+    }
+
+    .badge.green  { color: var(--green);  border-color: rgba(52,211,153,.25); background: rgba(52,211,153,.07); }
+    .badge.blue   { color: var(--accent); border-color: rgba(79,142,247,.25); background: rgba(79,142,247,.07); }
+    .badge.yellow { color: var(--yellow); border-color: rgba(251,191,36,.25); background: rgba(251,191,36,.07); }
+
+    /* ── Layout ── */
+    main { max-width: var(--max-w); margin: 0 auto; }
+
+    /* ── Quick Summary cards ── */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 56px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .summary-card .icon {
+      font-size: 26px;
+      flex-shrink: 0;
+      line-height: 1;
+      margin-top: 2px;
+    }
+
+    .summary-card strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .summary-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* ── Sections ── */
+    section { margin-bottom: 48px; }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(79,142,247,.15);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 24px 0 10px;
+    }
+
+    p { color: var(--text-muted); margin-bottom: 14px; }
+
+    ul, ol {
+      color: var(--text-muted);
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    /* ── Callout boxes ── */
+    .callout {
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin: 20px 0;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .callout .ci { font-size: 20px; flex-shrink: 0; }
+
+    .callout.green  { background: rgba(52,211,153,.06);  border: 1px solid rgba(52,211,153,.2);  color: #a7f3d0; }
+    .callout.blue   { background: rgba(79,142,247,.06);  border: 1px solid rgba(79,142,247,.2);  color: #bfdbfe; }
+    .callout.yellow { background: rgba(251,191,36,.06);  border: 1px solid rgba(251,191,36,.2);  color: #fde68a; }
+
+    /* ── Permission table ── */
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin: 20px 0;
+    }
+
+    .perm-table th {
+      text-align: left;
+      padding: 10px 14px;
+      background: var(--surface-2);
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .perm-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-muted);
+      vertical-align: top;
+    }
+
+    .perm-table tr:last-child td { border-bottom: none; }
+    .perm-table tr:hover td { background: var(--surface-2); }
+
+    .perm-name {
+      font-family: "SF Mono", "Fira Code", monospace;
+      font-size: 12px;
+      color: var(--accent);
+      background: rgba(79,142,247,.1);
+      padding: 2px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    /* ── Rights grid ── */
+    .rights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .right-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      font-size: 13px;
+    }
+
+    .right-card .ri { font-size: 22px; margin-bottom: 8px; }
+    .right-card strong { display: block; color: #fff; margin-bottom: 4px; font-size: 14px; }
+    .right-card p { font-size: 13px; color: var(--text-muted); margin: 0; }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(79,142,247,.12) 0%, rgba(30,35,48,.8) 100%);
+      border: 1px solid rgba(79,142,247,.3);
+      border-radius: var(--radius);
+      padding: 28px;
+      text-align: center;
+    }
+
+    .contact-card h3 { color: #fff; margin: 0 0 8px; font-size: 18px; }
+    .contact-card p  { margin: 0 0 20px; font-size: 14px; }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: background .2s;
+    }
+
+    .contact-btn:hover { background: var(--accent-dim); }
+
+    /* ── Footer ── */
+    footer {
+      max-width: var(--max-w);
+      margin: 48px auto 0;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 540px) {
+      .summary-grid { grid-template-columns: 1fr; }
+      .rights-grid  { grid-template-columns: 1fr 1fr; }
+      h2 { font-size: 17px; }
+    }
+
+    @media (max-width: 340px) {
+      .rights-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════ HEADER ═══════════════════ -->
+  <header>
+    <div class="app-icon">🔍</div>
+    <h1>AI Truth Scanner<span>: Lie Test</span></h1>
+    <p class="subtitle">Privacy Policy</p>
+    <div class="badges">
+      <span class="badge green">Privacy First</span>
+      <span class="badge blue">On-device Processing</span>
+      <span class="badge blue">No Account Required</span>
+      <span class="badge yellow">AdMob Disclosure</span>
+      <span class="badge green">No Server Processing</span>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════ QUICK SUMMARY ═══════════════════ -->
+    <div class="summary-grid">
+      <div class="summary-card">
+        <div class="icon">📱</div>
+        <div>
+          <strong>100% On-Device</strong>
+          <p>All camera and microphone analysis happens locally on your device. Nothing is sent to our servers.</p>
+        </div>
+      </div>
+      <div class="summary-card">
+        <div class="icon">🚫</div>
+        <div>
+          <strong>No Accounts</strong>
+          <p>No registration, no login, no email — we never know who you are.</p>
+        </div>
+      </div>
+      <div class="summary-card">
+        <div class="icon">💾</div>
+        <div>
+          <strong>Local Storage Only</strong>
+          <p>Your scan history is stored in SharedPreferences on your device and never leaves it.</p>
+        </div>
+      </div>
+      <div class="summary-card">
+        <div class="icon">📢</div>
+        <div>
+          <strong>Ads via AdMob</strong>
+          <p>We show ads through Google AdMob. Google may collect certain identifiers for ad personalisation.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════ 1. INTRODUCTION ═══════════════════ -->
+    <section id="introduction">
+      <h2><span class="num">1</span> Introduction</h2>
+      <p>
+        Welcome to <strong>AI Truth Scanner: Lie Test</strong> ("the App", "we", "us", or "our").
+        This Privacy Policy explains how we handle information when you use our Android application,
+        and it applies to all users worldwide, including those in the European Economic Area (EEA)
+        under the General Data Protection Regulation (GDPR).
+      </p>
+      <p>
+        By installing or using the App you acknowledge that you have read and understood this policy.
+        If you do not agree, please uninstall the App.
+      </p>
+      <p>
+        <strong>Effective Date:</strong> June 21, 2026 &nbsp;|&nbsp;
+        <strong>Last Updated:</strong> June 21, 2026
+      </p>
+    </section>
+
+    <!-- ═══════════════════ 2. DATA CONTROLLER ═══════════════════ -->
+    <section id="controller">
+      <h2><span class="num">2</span> Data Controller</h2>
+      <p>
+        For users in the EEA, the data controller is the developer of AI Truth Scanner: Lie Test.
+        You may contact us at the email address listed in the
+        <a href="#contact" style="color:var(--accent)">Contact</a> section below.
+      </p>
+      <div class="callout blue">
+        <span class="ci">ℹ️</span>
+        <span>
+          Because the App does not collect personal data from you directly, the role of data controller
+          is relevant primarily in the context of Google AdMob's advertising SDK, which operates under
+          Google's own data controller and processor agreements.
+        </span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ 3. PERMISSIONS ═══════════════════ -->
+    <section id="permissions">
+      <h2><span class="num">3</span> App Permissions &amp; How We Use Them</h2>
+      <p>
+        The App requests the following Android runtime permissions. We only request permissions that
+        are strictly necessary for core features.
+      </p>
+
+      <table class="perm-table">
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Why it is needed</th>
+            <th>Sent off-device?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="perm-name">CAMERA</span></td>
+            <td>
+              Captures a live video feed during a lie-detection session. Facial micro-expressions
+              and visual cues are analysed entirely on-device in real time. Captured photos may be temporarily stored on the 
+              device for result visualization and sharing purposes. These images are never uploaded to our servers and remain on the user's device.
+            </td>
+            <td><strong style="color:var(--green)">Never</strong></td>
+          </tr>
+          <tr>
+            <td><span class="perm-name">RECORD_AUDIO</span></td>
+            <td>
+              Records the subject's voice during a session. Audio waveforms and vocal patterns
+              are analysed locally on-device. No audio recordings are retained after the session ends.
+            </td>
+            <td><strong style="color:var(--green)">Never</strong></td>
+          </tr>
+          <tr>
+            <td><span class="perm-name">INTERNET</span></td>
+            <td>
+              Required solely for Google AdMob to load and display advertisements. No personal
+              data collected by us is transmitted over this connection.
+            </td>
+            <td>Only via AdMob SDK (see §6)</td>
+          </tr>
+          <tr>
+            <td><span class="perm-name">ACCESS_NETWORK_STATE</span></td>
+            <td>
+              Lets AdMob determine whether the device has an active internet connection before
+              attempting to load an ad.
+            </td>
+            <td>Only via AdMob SDK</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout green">
+        <span class="ci">✅</span>
+        <span>
+          <strong>Key commitment:</strong> Camera frames and audio recordings are processed locally on your device.
+Temporary files may be created during analysis or sharing workflows and are deleted automatically after use.
+They are never uploaded to our servers.
+        </span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ 4. DATA WE PROCESS ═══════════════════ -->
+    <section id="data-processed">
+      <h2><span class="num">4</span> Data We Process</h2>
+
+      <h3>4.1 Camera &amp; Visual Data</h3>
+      <p>
+        When you grant camera permission, the App accesses your device camera to capture a real-time
+        video stream. This stream is fed into an on-device AI model that analyses facial expressions,
+        eye movement, and other visual indicators. Captured photos may be temporarily stored on your device for result visualization and sharing. 
+        They are not uploaded to our servers and can be removed by clearing app data or uninstalling the app. 
+        Processing happens entirely within the App's runtime memory.
+      </p>
+
+      <h3>4.2 Microphone &amp; Audio Data</h3>
+      <p>
+        When you grant microphone permission, the App records a brief audio clip during each session.
+        The audio signal is analysed locally for vocal stress patterns and cadence variations. The raw
+        audio buffer is held only while the analysis is in progress and is discarded immediately
+        afterwards. Audio recordings may be temporarily stored on the device during processing and are deleted automatically after analysis.
+      </p>
+
+      <h3>4.3 Scan History (SharedPreferences)</h3>
+      <p>
+        After each session the App saves a summary result — such as a truth/stress percentage score
+        and a timestamp — to Android SharedPreferences (local device storage). This data exists only
+        on your device. It does not include raw camera frames, audio recordings, or any biometric data.
+        You can clear this history at any time from within the App's settings or by clearing the App's
+        data via your device settings.
+      </p>
+
+      <h3>4.4 Data We Do NOT Collect</h3>
+      <ul>
+        <li>Your name, email address, or any contact information</li>
+        <li>Device identifiers (we do not read them; AdMob may — see §6)</li>
+        <li>Location data of any kind</li>
+        <li>Biometric templates or voice prints</li>
+        <li>Usage analytics or crash reports sent to our servers</li>
+        <li>Any data via accounts, logins, or registration — there are none</li>
+      </ul>
+    </section>
+
+    <!-- ═══════════════════ 5. LOCAL STORAGE ═══════════════════ -->
+    <section id="local-storage">
+      <h2><span class="num">5</span> Local Storage &amp; Data Retention</h2>
+      <p>
+        The only persistent data the App stores is your scan history kept in SharedPreferences.
+        This storage is:
+      </p>
+      <ul>
+        <li><strong>Private</strong> — accessible only to the App, not to other apps on your device.</li>
+        <li><strong>On-device</strong> — never synced to any cloud service by us.</li>
+        <li><strong>Deletable</strong> — clear it at any time via the App's History screen or via
+            <em>Settings &rarr; Apps &rarr; AI Truth Scanner &rarr; Clear Data</em> on your device.</li>
+        <li><strong>Removed on uninstall</strong> — uninstalling the App permanently deletes all
+            SharedPreferences data.</li>
+      </ul>
+      <div class="callout yellow">
+        <span class="ci">⚠️</span>
+        <span>
+          If your device has Google Backup enabled, Android may back up SharedPreferences data to
+          your Google account. You can disable this for individual apps in your device's backup
+          settings. We have no access to or control over this backup.
+        </span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ 6. ADMOB ═══════════════════ -->
+    <section id="admob">
+      <h2><span class="num">6</span> Advertising — Google AdMob</h2>
+      <p>
+        The App is free and is supported by advertising provided by
+        <strong>Google AdMob</strong> (Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA).
+        AdMob is a third-party service and operates independently of us.
+      </p>
+
+      <h3>6.1 What AdMob May Collect</h3>
+      <p>
+        When an ad is displayed, the AdMob SDK may collect and process the following on Google's behalf:
+      </p>
+      <ul>
+        <li>Advertising identifier (Android Advertising ID / GAID) and ad-interaction signals</li>
+        <li>IP address and approximate location derived from it</li>
+        <li>Device model, operating system version, and language</li>
+        <li>Ad impressions and click events</li>
+        <li>App usage context (which screen an ad appeared on)</li>
+      </ul>
+
+ 
+      <h3>6.3 Google's Privacy Policy</h3>
+      <p>
+        Google's data use is governed by Google's Privacy Policy and Google's EU User Consent Policy.
+        For details on how Google uses data from apps that use their services, please refer to
+        Google's official policies available at <strong>google.com/policies/privacy</strong>.
+      </p>
+
+      <h3>6.4 Opting Out of Personalised Ads</h3>
+      <p>
+        You can opt out of personalised advertising at any time by going to
+        <em>Settings &rarr; Google &rarr; Ads &rarr; Opt out of Ads Personalisation</em> on your
+        Android device, or by resetting your Advertising ID.
+      </p>
+
+      <div class="callout blue">
+        <span class="ci">📢</span>
+        <span>
+          We do not share any personal data with Google AdMob ourselves. AdMob's SDK collects data
+          independently when ads are loaded. We have no access to the data AdMob collects.
+        </span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ 7. THIRD-PARTY SDKs ═══════════════════ -->
+    <section id="third-party">
+      <h2><span class="num">7</span> Third-Party SDKs &amp; Services</h2>
+      <p>
+        The App currently integrates only the following third-party component:
+      </p>
+      <ul>
+        <li>
+          <strong>Google AdMob SDK</strong> — advertising (see §6). Google acts as an independent
+          data controller for the data it collects through this SDK.
+        </li>
+      </ul>
+      <p>
+        We do not integrate any analytics SDKs (Firebase Analytics, Mixpanel, etc.),
+        crash-reporting services, social SDKs, or any other third-party libraries that transmit
+        data externally.
+      </p>
+    </section>
+
+    <!-- ═══════════════════ 8. NO SERVER-SIDE ANALYSIS ═══════════════════ -->
+    <section id="no-server">
+      <h2><span class="num">8</span> No Server-Side Processing</h2>
+      <div class="callout green">
+        <span class="ci">🛡️</span>
+        <span>
+          <strong>We do not operate any backend server.</strong> The App does not make API calls
+          to our servers for analysis. All AI inference — facial, vocal, and stress analysis —
+          runs on your device using on-device machine-learning models bundled with the App.
+          Your data never leaves your phone for processing purposes.
+        </span>
+      </div>
+      <p>
+        This design means there is no risk of your camera frames or audio clips being intercepted
+        in transit, stored in a data centre, or accessed by our team.
+      </p>
+    </section>
+
+    <!-- ═══════════════════ 9. CHILDREN ═══════════════════ -->
+    <section id="children">
+      <h2><span class="num">9</span> Children's Privacy</h2>
+      <p>
+        The App is not directed at children under 13 years of age (or under 16 in EEA member states
+        where a higher age applies). We do not knowingly collect personal information from children.
+        If you are a parent or guardian and believe your child has used the App, please contact us.
+        Because we do not collect personal data on our servers, there is nothing for us to delete;
+        however, we can advise on clearing locally stored data from the device.
+      </p>
+    </section>
+
+    <!-- ═══════════════════ 10. GDPR RIGHTS ═══════════════════ -->
+    <section id="gdpr">
+      <h2><span class="num">10</span> Your Rights (GDPR &amp; Global)</h2>
+      <p>
+        Because we do not collect or store personal data on our servers, most GDPR rights are
+        exercised directly on your device. The table below explains how each right applies:
+      </p>
+
+      <div class="rights-grid">
+        <div class="right-card">
+          <div class="ri">📋</div>
+          <strong>Right of Access</strong>
+          <p>All data is on your device — view scan history within the App at any time.</p>
+        </div>
+        <div class="right-card">
+          <div class="ri">✏️</div>
+          <strong>Right to Rectification</strong>
+          <p>Edit or delete individual history entries directly inside the App.</p>
+        </div>
+        <div class="right-card">
+          <div class="ri">🗑️</div>
+          <strong>Right to Erasure</strong>
+          <p>Clear App data via device settings or uninstall to erase all local data.</p>
+        </div>
+        <div class="right-card">
+          <div class="ri">⏸️</div>
+          <strong>Right to Restriction</strong>
+          <p>Revoke camera/microphone permissions at any time via Android's app permission settings.</p>
+        </div>
+        <div class="right-card">
+          <div class="ri">📦</div>
+          <strong>Right to Portability</strong>
+          <p>Scan summaries are stored in SharedPreferences. Contact us if you need an export.</p>
+        </div>
+        <div class="right-card">
+          <div class="ri">🚫</div>
+          <strong>Right to Object</strong>
+          <p>Opt out of personalised ads at any time via Android's ad settings (see §6.4).</p>
+        </div>
+        <div class="right-card">
+          <div class="ri">🤖</div>
+          <strong>Automated Decisions</strong>
+          <p>App results are for entertainment only — not used for any legal or binding decisions.</p>
+        </div>
+        <div class="right-card">
+          <div class="ri">⚖️</div>
+          <strong>Right to Complain</strong>
+          <p>EEA users may lodge a complaint with their local data protection authority (e.g. ICO in the UK).</p>
+        </div>
+      </div>
+
+      <p style="margin-top:16px">
+        To exercise any right or contact us about privacy concerns, see the
+        <a href="#contact" style="color:var(--accent)">Contact</a> section.
+      </p>
+    </section>
+
+    <!-- ═══════════════════ 11. LEGAL BASIS (GDPR) ═══════════════════ -->
+    <section id="legal-basis">
+      <h2><span class="num">11</span> Legal Basis for Processing (GDPR)</h2>
+      <p>For EEA users, our legal bases under GDPR Article 6 are:</p>
+      <ul>
+        <li>
+          <strong>Consent (Art. 6(1)(a))</strong> — Camera and microphone access is granted by you
+          at runtime via Android's permission prompt. You may revoke consent at any time via device
+          settings.
+        </li>
+        <li>
+          <strong>Legitimate Interests (Art. 6(1)(f))</strong> — Non-personalised advertising enables
+          us to offer the App free of charge. This interest does not override your fundamental rights
+          and freedoms.
+        </li>
+        <li>
+          <strong>Consent (Art. 6(1)(a))</strong> — Advertising may be personalised or non-personalised depending on Google AdMob settings, 
+          user consent where required, and device advertising preferences.
+        </li>
+      </ul>
+      <p>
+        Camera and microphone data is processed locally on the device. Temporary files may be created during analysis and are 
+        automatically deleted after processing. No camera or audio data is uploaded to our servers.
+      </p>
+    </section>
+
+    <!-- ═══════════════════ 12. DATA SECURITY ═══════════════════ -->
+    <section id="security">
+      <h2><span class="num">12</span> Data Security</h2>
+      <p>We take the security of your information seriously:</p>
+      <ul>
+        <li>All analysis is performed locally — no transmission means no interception risk.</li>
+        <li>SharedPreferences data is stored in the App's private data directory, inaccessible to
+            other apps on non-rooted devices.</li>
+        <li>The App does not store biometric raw data — only derived summary scores.</li>
+        <li>We do not maintain databases or user accounts that could be breached.</li>
+      </ul>
+      <p>
+        No method of electronic storage is 100% secure. However, because we store minimal data
+        locally and transmit none to our servers, the risk surface is extremely limited.
+      </p>
+    </section>
+
+    <!-- ═══════════════════ 13. INTERNATIONAL TRANSFERS ═══════════════════ -->
+    <section id="transfers">
+      <h2><span class="num">13</span> International Data Transfers</h2>
+      <p>
+        We do not transfer your personal data internationally, as we do not collect it on our servers.
+        Google AdMob may transfer data internationally as part of Google's global infrastructure,
+        subject to Google's own Standard Contractual Clauses and transfer mechanisms as described in
+        Google's Privacy Policy.
+      </p>
+    </section>
+
+    <!-- ═══════════════════ 14. DISCLAIMER ═══════════════════ -->
+    <section id="disclaimer">
+      <h2><span class="num">14</span> Entertainment Disclaimer</h2>
+      <div class="callout yellow">
+        <span class="ci">⚠️</span>
+        <span>
+          <strong>AI Truth Scanner: Lie Test is an entertainment application.</strong>
+          The results produced are not scientifically validated lie-detection and must not be used
+          for any consequential, legal, employment, medical, or investigative purpose. Do not use
+          this App to make decisions that could harm any individual. Results are indicative and
+          for entertainment purposes only.
+        </span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════ 15. POLICY CHANGES ═══════════════════ -->
+    <section id="changes">
+      <h2><span class="num">15</span> Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. When we do, we will update the
+        "Last Updated" date at the top of this page and, where required by law, notify you
+        through a notice within the App or on our Google Play Store listing.
+      </p>
+      <p>
+        We encourage you to review this policy periodically. Continued use of the App after
+        changes are posted constitutes your acceptance of the updated policy.
+      </p>
+    </section>
+
+    <!-- ═══════════════════ 16. CONTACT ═══════════════════ -->
+    <section id="contact">
+      <h2><span class="num">16</span> Contact Us</h2>
+      <p>
+        If you have any questions, concerns, or requests regarding this Privacy Policy or your
+        data, please reach out to us:
+      </p>
+      <div class="contact-card">
+        <h3>Get in Touch</h3>
+        <p>We typically respond within 30 days, as required by GDPR.</p>
+        <a class="contact-btn" href="mailto:brsyldrm10.5@gmail.com">
+          ✉️ &nbsp;brsyldrm10.5@gmail.com
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer>
+    <span>&copy; 2026 AI Truth Scanner: Lie Test. All rights reserved.</span>
+    <span>Effective: June 21, 2026</span>
+  </footer>
+
+</body>
+</html>
